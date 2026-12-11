@@ -14,3 +14,7 @@
 :family: **Mis padres y mi laptop mis mayores aliados**
 
 
+### :zap: Recent Activity
+<!--RECENT_ACTIVITY:start-->
+
+<!--RECENT_ACTIVITY:end-->
