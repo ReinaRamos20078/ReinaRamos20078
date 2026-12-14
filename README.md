@@ -16,9 +16,9 @@
 
 ### :zap: Recent Activity
 <!--RECENT_ACTIVITY:start-->
-1. ⬆️ Pushed undefined commit(s) to [TeamYinYan/.github](https://github.com/TeamYinYan/.github)<br>
-2. ✌️ Released [v0.1.0](https://github.com/ReinaRamos20078/tercerRepoDed/releases/tag/v0.1.0) in [ReinaRamos20078/tercerRepoDed](https://github.com/ReinaRamos20078/tercerRepoDed)<br>
-3. 💪 Opened PR [#3](undefined) in [ReinaRamos20078/miCuartoReposi](https://github.com/ReinaRamos20078/miCuartoReposi)<br>
-4. 💪 Opened PR [#2](undefined) in [ReinaRamos20078/miCuartoReposi](https://github.com/ReinaRamos20078/miCuartoReposi)<br>
-5. ⬆️ Pushed undefined commit(s) to [ReinaRamos20078/ReinaRamos20078](https://github.com/ReinaRamos20078/ReinaRamos20078)<br>
+1. ⬆️ Pushed undefined commit(s) to [ReinaRamos20078/miCuartoReposi](https://github.com/ReinaRamos20078/miCuartoReposi)<br>
+2. ⬆️ Pushed undefined commit(s) to [ReinaRamos20078/miCuartoReposi](https://github.com/ReinaRamos20078/miCuartoReposi)<br>
+3. ⬆️ Pushed undefined commit(s) to [ReinaRamos20078/miCuartoReposi](https://github.com/ReinaRamos20078/miCuartoReposi)<br>
+4. ⬆️ Pushed undefined commit(s) to [ReinaRamos20078/miCuartoReposi](https://github.com/ReinaRamos20078/miCuartoReposi)<br>
+5. ⬆️ Pushed undefined commit(s) to [ReinaRamos20078/miCuartoReposi](https://github.com/ReinaRamos20078/miCuartoReposi)<br>
 <!--RECENT_ACTIVITY:end-->
